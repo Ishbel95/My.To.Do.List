@@ -17,8 +17,6 @@ export type ToDoList = {
 
 export type UserAccount = {
   id?: UUID;
-  accountRef?: string;
-  username?: string;
   email?: string;
   password?: string;
   toDoLists?: ToDoList[];

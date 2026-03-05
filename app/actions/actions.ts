@@ -41,7 +41,7 @@ export async function addListItems(formData: FormData) {
   });
 
   try {
-    await data.addListItems(listId, item, completeBy?.toISOString(), completed);
+    await data.addListItems(listId, item, completeBy, completed);
   } catch (error) {
     console.error(error);
     return {

@@ -1,10 +1,6 @@
-import Link from "next/link";
-
-import List from "./components/List";
 import { Suspense } from "react";
 import AddNewList from "./components/AddNewList";
 import AllLists from "./components/AllLists";
-import Pagination from "./components/Pagination";
 
 export default async function Page(props: {
   searchParams?: Promise<{ query?: string; page?: string }>;

@@ -6,7 +6,6 @@ export default function Page() {
     <section>
       <h1>Dashboard Page</h1>
       <ListSearch placeholder="Have a look for a list" />
-      <Link href={"/"}>Home</Link>
     </section>
   );
 }
